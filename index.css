@@ -1,0 +1,83 @@
+*body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header{
+    background-color: white;
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(21, 19, 19, 0.742);
+}
+.logo h1{
+    margin-left: 1px;
+}
+.navlinks{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 1.3rem;
+    color: rgba(0, 0, 0, 0.551);
+}
+.username{
+    color: rgb(35, 180, 232);
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    /* border: 2px solid skyblue; */
+    padding: 1.5rem;
+    border-radius: 13%;
+    background-color: rgba(154, 218, 244, 0.468);
+}
+.hero{
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+.leftdiv{
+    margin-left: 130px;
+}
+.leftdiv h1{
+    color:rgba(21, 19, 19, 0.742) ;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#Laundry{
+    color:blue;
+}
+.leftdiv p{
+    font-family: Arial, Helvetica, sans-serif;
+    word-spacing: 0.2rem;
+    color: rgba(0, 0, 0, 0.551);
+    line-height: 0.4;
+}
+.service-btn{
+    background-color: blue;
+    color: white;
+    width: 160px;
+    padding: 1.1rem;
+    border-radius: 11%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.rightdiv{
+    width: 600px;
+}
+img{
+    width: 60%;
+    margin-right: 40px;
+}
